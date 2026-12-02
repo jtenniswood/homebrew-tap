@@ -1,6 +1,6 @@
 cask "espdesktop" do
-  version "1.6.4"
-  sha256 "1547ec0f51b7f5ce4e32bc9d55486e45c9151d50d5946d8d61a76ca1ef70cc39"
+  version "1.6.5"
+  sha256 "13327d61a1055db0d4055f41c43b7d5d080fb3e71d4835a26ab72967b517b9d3"
 
   url "https://github.com/jtenniswood/espdesktop/releases/download/v#{version}/EspDesktop-#{version}.zip"
   name "EspDesktop"
